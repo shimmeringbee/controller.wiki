@@ -14,25 +14,25 @@ The API version is seperate to any version of the `controller`, and is a version
 
 ### /api/v1/gateways
 
-### /api/v1/gateways/<id>/devices
+### /api/v1/gateways/&lt;id>/devices
 
 
 ## Devices - /api/v1/devices
 
 ### /api/v1/devices
 
-### /api/v1/devices/<id>/capability/<name>/<cmd>
+### /api/v1/devices/&lt;id>/capability/&lt;name>/<cmd>
 
 
 ## Zones - /api/v1/zones
 
 ### /api/v1/zones
 
-### /api/v1/zones/<id>
+### /api/v1/zones/&lt;id>
 
-### /api/v1/zones/<id>/devices
+### /api/v1/zones/&lt;id>/devices
 
-### /api/v1/zones/<id>/capability/<name>/<cmd>
+### /api/v1/zones/&lt;id>/capability/&lt;name>/&lt;cmd>
 
 # Authentication, Authorization and Accounting
 
