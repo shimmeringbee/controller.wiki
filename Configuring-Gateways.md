@@ -58,6 +58,6 @@ The network block is the definition of your Zigbee network, here you must provid
 
 The channel can be between 11 and 26, however Zigbee Light Link requires devices operate on 11, 15, 20, or 25 (these are gaps between common 802.11 WiFi channels). The ZLL default is actully 15, if you live in a high population density area you may wish to choose a different channel. 
 
-Unless you have good reason to deviate from ZLL, choose one of the four.
+Unless you have good reason to deviate from ZLL, choose one of the four. By deviating away from 15, some devices may take longer to pair, but still should after a while.
 
 **Note if you change any of the settings in the network block, you will have to repair ALL of your devices.**
