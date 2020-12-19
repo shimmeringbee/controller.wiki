@@ -1,0 +1,1 @@
+Interfaces are a method of interacting with the controller from a client perspective, such as HTTP(S), WS(S), MQTT or other such technologies. These are not devices that can be controlled, please see [Configuring Gateways](Configuring-Gateways) for devices like Zigbee or ModBus controllers.
