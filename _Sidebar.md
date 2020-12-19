@@ -7,4 +7,4 @@ Getting Started
 
 HTTP Interface
 
-* [Devices](HTTP-Interface-Devices)
+* [Devices](HTTP-Interface---v1---Devices)
