@@ -12,4 +12,8 @@ Output will be a compiled executable called `controller` that can be left in sit
 
 # Download Precompiled Package From GitHub
 
-**This is not currently available.**
+**Planned, but not currently available.**
+
+# Docker Container
+
+**Planned, but not currently available.**
