@@ -2,7 +2,8 @@
 
 Cloning the `controller` repository and building with the Go command line tools.
 
-```git clone http://github.com/shimmeringbee/controller
+```
+git clone http://github.com/shimmeringbee/controller
 cd controller
 go build
 ```
