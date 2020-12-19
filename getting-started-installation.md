@@ -8,7 +8,7 @@ cd controller
 go build
 ```
 
-Output will be a file called `controller` that can be left in situ, or moved anywhere on system, and optionally you can place it in your `$PATH`.
+Output will be a compiled executable called `controller` that can be left in situ, or moved anywhere on system, and optionally you can place it in your `$PATH`.
 
 # Download Precompiled Package From GitHub
 
