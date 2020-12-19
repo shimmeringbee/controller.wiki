@@ -4,6 +4,7 @@ This capability usually only exists on the self device that represents a gateway
 
 Enables device discovery on the gateway the device represents, enablement will fail if Duration is not specified &gt; 0.
 
+**Options / Body**
 ```
 {
     "Duration": <discovery duration in milliseconds>
@@ -13,3 +14,5 @@ Enables device discovery on the gateway the device represents, enablement will f
 ### Disable
 
 Disables device discovery on the gateway the device represents.
+
+**No Options / Body**
