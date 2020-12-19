@@ -2,4 +2,4 @@ Interfaces are a method of interacting with the controller from a client perspec
 
 *At current Interfaces must be configured by adding a file to the appropriate configuration directory, they can not yet be configured at runtime.*
 
-Configuration files must be located in the `&lft;config&gt;/interfaces` directory, see [Running](Running) for the default location on your operating system.
+Configuration files must be located in the `<config>/interfaces` directory, see [Running](Running) for the default location on your operating system.
