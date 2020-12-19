@@ -1,4 +1,4 @@
-This capability usually only exists on the self device that represents a gateway.
+This capability usually only exists on the self device that represents a gateway. It is used to control if devices can be added to a device, or to search for new devices that may have been added but require a rescan of a bus or similar.
 
 ### Enable
 
