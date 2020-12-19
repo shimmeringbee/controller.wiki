@@ -5,7 +5,7 @@ Getting Started
 * [Configuring Interfaces](Configuring-Interfaces)
 * [Configuring Gateways](Configuring-Gateways)
 
-HTTP Interface
+HTTP Interface (v1)
 
 * [Devices](HTTP-Interface---v1---Devices)
 * [Gateways](HTTP-Interface---v1---Gateways)
