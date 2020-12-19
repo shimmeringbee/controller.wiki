@@ -9,3 +9,4 @@ HTTP Interface
 
 * [Devices](HTTP-Interface---v1---Devices)
 * [Gateways](HTTP-Interface---v1---Gateways)
+* [Zones](HTTP-Interface---v1---Zones)
