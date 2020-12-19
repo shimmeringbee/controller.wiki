@@ -4,7 +4,8 @@ Cloning the `controller` repository and building with the Go command line tools.
 
 ```git clone http://github.com/shimmeringbee/controller
 cd controller
-go build```
+go build
+```
 
 Output will be a file called `controller` that can be left in situ, or moved anywhere on system, and optionally you can place it in your `$PATH`.
 
