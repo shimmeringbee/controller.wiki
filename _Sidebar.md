@@ -1,6 +1,6 @@
 Getting Started
 
-* [Installation](installation)
+* [Installation](getting-started/installation)
 * Running
 * Configuring Interfaces
 * Configuring Gateways
