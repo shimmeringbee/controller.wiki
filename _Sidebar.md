@@ -15,3 +15,4 @@ Capability Actions
 
 * [Device Discovery](Capability-Actions---Device-Discovery)
 * [Enumerate Device](Capability-Actions---Enumerate-Device)
+* [On / Off](Capability-Actions---On-Off)
