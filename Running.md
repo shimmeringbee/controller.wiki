@@ -16,7 +16,7 @@ By default `controller` will look for configuration directories in your operatin
 
 |Option|Description|Default|
 |-|-|-|
-|--config-directory <dir>|Directory to use for static configuration files, such as interface and gateway configuration.|<default>/config|
-|--data-directory <dir>|Directory to use for live or cached data by the controller, such as device caches, states, etc.|<default>/data|
-|--log-directory <dir>|Directory to use for logs of operation.|<default>/logs|
+|--config-directory &lt;dir&gt;|Directory to use for static configuration files, such as interface and gateway configuration.|&lt;default&gt;/config|
+|--data-directory &lt;dir&gt;|Directory to use for live or cached data by the controller, such as device caches, states, etc.|&lt;default&gt;/data|
+|--log-directory &lt;dir&gt;|Directory to use for logs of operation.|&lt;default&gt;/logs|
 
