@@ -22,4 +22,4 @@ By default `controller` will look for configuration directories in your operatin
 
 ## Logging
 
-At logging can not be configure to log to a file, and instead will only be output to STDOUT/STDERR as appropriate.
+At current logging can not be configure to log to a file, and instead will only be output to STDOUT/STDERR as appropriate.
