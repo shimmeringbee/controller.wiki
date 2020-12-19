@@ -20,3 +20,6 @@ By default `controller` will look for configuration directories in your operatin
 |--data-directory &lt;dir&gt;|Directory to use for live or cached data by the controller, such as device caches, states, etc.|&lt;default&gt;/data|
 |--log-directory &lt;dir&gt;|Directory to use for logs of operation.|&lt;default&gt;/logs|
 
+## Logging
+
+At logging can not be configure to log to a file, and instead will only be output to STDOUT/STDERR as appropriate.
