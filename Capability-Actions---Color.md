@@ -24,7 +24,7 @@ The body accepts multiple different color spaces, if multiple are provided the f
     "XYY": {
         "X": <CIE 1931 X coordinate>,
         "Y": <CIE 1931 Y coordinate (sometimes written as lower case y)>,
-        "Y2": <CIE 1931 Y2 coordinate (sometimes written as upper case Y)>,
+        "Y2": <CIE 1931 Y2 coordinate (sometimes written as upper case Y)>
     },
     "HSV": {
         "Hue": <hue in float point degrees, 0..360>,
@@ -34,7 +34,7 @@ The body accepts multiple different color spaces, if multiple are provided the f
     "RGB": {
         "R": <red color mix, 0..255>,
         "G": <green color mix, 0..255>,
-        "B": <blue color mix, 0..255>,
+        "B": <blue color mix, 0..255>
     },
     "Duration": <colorchange duration in milliseconds>
 }
