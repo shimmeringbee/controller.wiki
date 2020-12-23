@@ -17,4 +17,5 @@ Capability Actions
 * [Enumerate Device](Capability-Actions---Enumerate-Device)
 * [On / Off](Capability-Actions---On-Off)
 * [Level](Capability-Actions---Level)
+* [Color](Capability-Actions---Color)
 * [Alarm Warning Device](Capability-Actions---Alarm-Warning-Device)
