@@ -14,6 +14,7 @@ HTTP Interface (v1)
 Capability Actions
 
 * [Device Discovery](Capability-Actions---Device-Discovery)
+* [Device Removal](Capability-Actions---Device-Removal)
 * [Enumerate Device](Capability-Actions---Enumerate-Device)
 * [On / Off](Capability-Actions---On-Off)
 * [Level](Capability-Actions---Level)
