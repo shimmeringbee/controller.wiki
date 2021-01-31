@@ -33,9 +33,13 @@ Modifies the zones metadata.
 
 ```
 {
-    "Name": <name of zone>
+    "Name": <name of zone>,
+    "ReorderBefore": <id of zone to place this zone before>,
+    "ReorderAfter": <id of zone to place this zone after>
 }
 ```
+
+All parameters are optional in the body, while `ReorderBefore` and `ReorderAfter` can both be specified, `ReorderAfter` will take priority.
 
 ### PUT: /api/v1/zones/&lt;zone id&gt;/devices/&lt;device identifier&gt;
 
