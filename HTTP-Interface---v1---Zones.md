@@ -39,7 +39,7 @@ Modifies the zones metadata.
 }
 ```
 
-All parameters are optional in the body, while `ReorderBefore` and `ReorderAfter` can both be specified, `ReorderAfter` will take priority.
+All parameters are optional in the body, while `ReorderBefore` and `ReorderAfter` can both be specified, `ReorderAfter` will take priority. A zone can only be reordered within the same parent zone, a zone must be moved to the new parent before it can be reordered.
 
 ### PUT: /api/v1/zones/&lt;zone id&gt;/devices/&lt;device identifier&gt;
 
